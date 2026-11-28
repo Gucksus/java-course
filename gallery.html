@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+  <h1>Interactive Photo Gallery</h1>
+
+  <!-- The preview box. The text inside is the original text undo() restores. -->
+  <div id="image">Hover over an image below to display here.</div>
+
+  <div class="preview-gallery">
+    <img class="preview" src="images/one.jpg"   alt="Sunset over the bay"
+         onmouseover="upDate(this)" onmouseout="undo()"
+         onfocus="upDate(this)"     onblur="undo()" tabindex="0">
+
+    <img class="preview" src="images/two.jpg"   alt="City lights at night"
+         onmouseover="upDate(this)" onmouseout="undo()"
+         onfocus="upDate(this)"     onblur="undo()" tabindex="0">
+
+    <img class="preview" src="images/three.jpg" alt="Snow-covered pines"
+         onmouseover="upDate(this)" onmouseout="undo()"
+         onfocus="upDate(this)"     onblur="undo()" tabindex="0">
+
+    <img class="preview" src="images/four.jpg"  alt="Desert dunes at dawn"
+         onmouseover="upDate(this)" onmouseout="undo()"
+         onfocus="upDate(this)"     onblur="undo()" tabindex="0">
+  </div>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
